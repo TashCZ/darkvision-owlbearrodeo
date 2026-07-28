@@ -1,0 +1,10 @@
+{
+  "name": "True Darkvision Shader",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "action": {
+    "title": "Darkvision Shader Engine",
+    "popover": "/index.html"
+  },
+  "permissions": ["ITEM", "SCENE_EFFECTS"]
+}
