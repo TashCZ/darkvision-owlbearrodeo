@@ -4,6 +4,7 @@
   "manifest_version": 1,
   "action": {
     "title": "Darkvision Shader Engine",
+    "icon": "https://owlbear.rodeo",
     "popover": "/index.html"
   },
   "permissions": ["ITEM", "SCENE_EFFECTS"]
