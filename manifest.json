@@ -7,5 +7,8 @@
     "icon": "https://owlbear.rodeo",
     "popover": "/index.html"
   },
-  "permissions": ["ITEM", "SCENE_EFFECTS"]
+  "permissions": [
+    { "item": ["READ", "UPDATE"] },
+    { "sceneEffects": ["WRITE"] }
+  ]
 }
