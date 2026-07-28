@@ -6,9 +6,5 @@
     "title": "Darkvision Shader Engine",
     "icon": "https://owlbear.rodeo",
     "popover": "/index.html"
-  },
-  "permissions": [
-    { "item": ["READ", "UPDATE"] },
-    { "sceneEffects": ["WRITE"] }
-  ]
+  }
 }
